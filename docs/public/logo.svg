@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
+  <title id="title">AI 课程笔记</title>
+  <desc id="desc">一本书与神经网络节点组合而成的图标</desc>
+  <defs>
+    <linearGradient id="background" x1="16" y1="12" x2="112" y2="116" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#14213D"/>
+      <stop offset="1" stop-color="#1F4F78"/>
+    </linearGradient>
+    <linearGradient id="pages" x1="31" y1="43" x2="96" y2="96" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#EAF4FF"/>
+      <stop offset="1" stop-color="#93C5FD"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="url(#background)"/>
+  <path d="M64 49c-11-8-24-9-35-5v45c12-4 25-2 35 6 10-8 23-10 35-6V44c-11-4-24-3-35 5Z" fill="url(#pages)"/>
+  <path d="M64 49v46M35 52c9-2 18-1 26 5M93 52c-9-2-18-1-26 5" fill="none" stroke="#193B63" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"/>
+  <path d="M47 39 61 29l17 7 13-12" fill="none" stroke="#FBBF24" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"/>
+  <circle cx="47" cy="39" r="5" fill="#FCD34D"/>
+  <circle cx="61" cy="29" r="5" fill="#FCD34D"/>
+  <circle cx="78" cy="36" r="5" fill="#FCD34D"/>
+  <circle cx="91" cy="24" r="5" fill="#FCD34D"/>
+</svg>
