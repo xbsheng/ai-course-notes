@@ -2,6 +2,7 @@
   "name": "ai-course-notes",
   "private": true,
   "type": "module",
+  "packageManager": "pnpm@11.2.2",
   "scripts": {
     "dev": "vitepress dev docs",
     "build": "vitepress build docs",
