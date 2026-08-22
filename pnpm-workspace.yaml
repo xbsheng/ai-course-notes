@@ -1,0 +1,3 @@
+# pnpm 设置（v11 用 allowBuilds，旧的 onlyBuiltDependencies 已失效）
+allowBuilds:
+  esbuild: true
