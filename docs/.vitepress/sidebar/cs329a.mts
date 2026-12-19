@@ -6,6 +6,7 @@ export const cs329aSidebar: DefaultTheme.SidebarItem[] = [
     items: [
       { text: '课程主页（日程/论文/考核）', link: '/cs329a/' },
       { text: '学习路线与总览', link: '/cs329a/chapters/course-notes' },
+      { text: '后半学期公开阅读与作业', link: '/cs329a/fall-2025-readings' },
       {
         text: '章节笔记',
         collapsed: false,

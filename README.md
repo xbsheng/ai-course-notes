@@ -9,3 +9,5 @@
 
 - `chapters/` 是按知识结构维护的正式笔记；
 - `video-guides/` 是对应视频的原始导读。
+
+[CS329A 2025 秋季公开阅读与作业导读](docs/cs329a/fall-2025-readings.md)
