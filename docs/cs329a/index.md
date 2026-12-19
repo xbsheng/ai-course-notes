@@ -38,7 +38,7 @@ search + LLM、RL 训练时扩展），再讲工具调用、代码、记忆、�
 | 9     | Oct 20       | Guest: Melvin Johnson (Google DeepMind) · Evolution of Post-training from Chatbots to Agents | —                                                                                                                                                                                                                                            |
 | 10–12 | Oct 24/27/31 | Midterm Presentations                                                                        | —                                                                                                                                                                                                                                            |
 | 13    | Nov 3        | Agentic Frameworks for Software Engineering                                                  | [CodeMonkeys](https://arxiv.org/abs/2501.14723)、[KernelBench](https://arxiv.org/pdf/2502.10517)、[Parallel Program LLM Optimizers](https://arxiv.org/abs/2410.15625)                                                                        |
-| 14    | Nov 7        | Augmenting Agents with Memory（Guest: Junchen Jiang, LMCache）                               | [Cartridges](https://arxiv.org/abs/2506.06266)、[MemGPT](https://arxiv.org/abs/2310.08560)、[CacheBlend](http://arxiv.org/abs/2405.16444)                                                                                                    |
+| 14    | Nov 7        | Augmenting Agents with Memory（Guest: Junchen Jiang, LMCache）                               | [Cartridges](https://arxiv.org/abs/2506.06266)、[MemGPT](https://arxiv.org/abs/2310.08560)、[CacheBlend](https://arxiv.org/abs/2405.16444)                                                                                                    |
 | 15    | Nov 10       | Guest: Denny Zhou (Google DeepMind) · LLM Reasoning                                          | —                                                                                                                                                                                                                                            |
 | 16    | Nov 14       | Guest: Thang Luong (Google DeepMind) · AlphaProof / AlphaGeometry / Gemini IMO               | —                                                                                                                                                                                                                                            |
 | 17    | Nov 17       | Agentic Evaluations & Long-Horizon Tasks                                                     | [Measuring AI Ability to Complete Long Tasks](https://arxiv.org/abs/2503.14499)、[GDPVal](https://arxiv.org/abs/2510.04374)、[DeepScholar-Bench](https://arxiv.org/abs/2508.20033)                                                           |
@@ -51,7 +51,7 @@ search + LLM、RL 训练时扩展），再讲工具调用、代码、记忆、�
 | 项目                          | 占比 | 时间                     |
 | ----------------------------- | ---- | ------------------------ |
 | Homework 1                    | 15%  | Oct 3 发布，Oct 13 截止  |
-| Homework 2                    | 15%  | Oct 14 发布，Oct 23 截止 |
+| Homework 2                    | 15%  | Oct 14 发布，Oct 22 截止（按官网日程） |
 | Homework 3                    | 20%  | Oct 23 发布，Nov 7 截止  |
 | Project Proposal              | 2.5% | Oct 10 截止              |
 | Midterm Presentation + Report | 10%  | Oct 24/27/31，5–10 分钟  |
@@ -66,11 +66,11 @@ search + LLM、RL 训练时扩展），再讲工具调用、代码、记忆、�
 
 ## 参考资料
 
-官方课件（slides）未公开，网上可用的替代资料：
+课程官网提供日程和指定论文，Stanford Online 播放列表公开 9 集选讲。分集编号与课表编号独立，课程官网未逐讲给出课件入口。
 
 | 资源                                                                                                                                      | 说明                                                 |
 | ----------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------- |
-| [CS329A 官方视频播放列表](https://www.youtube.com/playlist?list=PLangBM27OtEA)                                                            | 官方讲座录像（对应下方日程表）                       |
+| [CS329A 官方视频播放列表](https://www.youtube.com/playlist?list=PLangBM27OtEA)                                                            | 官方公开视频选讲（9 集）                       |
 | [flowioo/stanford-cs329a-self-improving-ai-agents](https://github.com/flowioo/stanford-cs329a-self-improving-ai-agents)                   | 9 集完整转录（英文字幕）+ 中文分集导读 + 原始视频    |
 | [ShouZhengAI/CS329A_CN](https://github.com/ShouZhengAI/CS329A_CN)                                                                         | 动手学 CS329A 中文版，含 Homework 中文版（长期维护） |
 | [dmathews-tech/cs329a-self-improving-ai-agents-study-guide](https://github.com/dmathews-tech/cs329a-self-improving-ai-agents-study-guide) | 英文学习指南                                         |
@@ -79,4 +79,4 @@ search + LLM、RL 训练时扩展），再讲工具调用、代码、记忆、�
 
 - [章节笔记](/cs329a/chapters/course-notes)：按课程知识结构重写并持续维护，建议从这里开始学习。
 - [视频导读](/cs329a/video-guides/part-01)：按官方视频集整理的原始导读，保留时间戳与视频脉络，适合配合录像查阅。
-- 每讲论文可在章节笔记中补充核心 idea、方法、实验与启发。
+- [后半学期公开阅读与作业导读](./fall-2025-readings.md)：第 13、14、17 讲指定论文，以及本学期三份公开作业。
